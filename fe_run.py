@@ -1,6 +1,6 @@
 
 import sys,json,time,numpy as np
-import fe2d_new,beam_ep2
+import fe2d as fe2d_new, beam_ep as beam_ep2
 tag=sys.argv[1];Bl=float(sys.argv[2]);g=float(sys.argv[3]);Th=float(sys.argv[4])
 b=beam_ep2.Beam(g=g,Bl=(Bl if Bl>0 else 6000.0),Theta=Th);P2=b.d0/5
 tend=0.95*b.run()['t']
