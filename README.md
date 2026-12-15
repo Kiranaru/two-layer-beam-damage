@@ -39,3 +39,29 @@ print(r['t'], r['layer'])
 
 `Theta=1e9` gives an elastic interface; a very large `Bl` approaches the ideal interface.
 
+python fe_run.py <tag> <Bl> <g> <Theta>
+python fe_run.py ep60_05 60 100 0.5
+
+
+`Bl <= 0` is the ideal interface, `Theta >= 1e8` an elastic one. The run takes from seconds to a few minutes and writes `fe_<tag>.json`.
+
+## Reference values
+
+| Case | t* |
+|---|---|
+| Kelly–Tyson, n = 3, g = 1, Θ = 0.8 | 8.364 |
+| Kelly–Tyson, n = 3, g = 100, Θ = 0.5 | 0.0274 |
+| Kelly–Tyson, n = 10, g = 100, Θ = 0.5 | 0.7845 |
+| Ideal interface, n = 3, g = 1 / 100 | 6.194 / 0.590 |
+| Elastic interface, g = 100, βL/2 = 20 | 0.3550 |
+| Elastic-plastic, g = 100, βL/2 = 60, Θ = 1 | 0.4468 |
+
+## Citation
+
+To be added after publication (DOI).
+
+## License
+
+See `LICENSE`.
+
+
