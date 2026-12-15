@@ -39,9 +39,10 @@ print(r['t'], r['layer'])
 
 `Theta=1e9` gives an elastic interface; a very large `Bl` approaches the ideal interface.
 
+```
 python fe_run.py <tag> <Bl> <g> <Theta>
 python fe_run.py ep60_05 60 100 0.5
-
+```
 
 `Bl <= 0` is the ideal interface, `Theta >= 1e8` an elastic one. The run takes from seconds to a few minutes and writes `fe_<tag>.json`.
 
